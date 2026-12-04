@@ -140,5 +140,8 @@ Python, SUMO, TraCI, Tkinter, XML
 
 ## Author
 
-[SreyaRajanMP](https://github.com/SreyaRajanMP)
-[Raghi KU] (https://GitHub.com/raghi05)
+[Sreya Rajan MP](https://github.com/SreyaRajanMP)
+Raghi KU
+Niranjana JS
+Megna Vinoj
+
